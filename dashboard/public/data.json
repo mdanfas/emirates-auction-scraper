@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:59:40.616710Z",
+  "generated_at": "2026-12-11T22:05:11.407776Z",
   "buynow": {
     "rak": {
       "emirate": "Ras Al Khaimah",
@@ -23160,7 +23160,7 @@
       "auction_id": "abudhabi_2026-09",
       "emirate": "Abu Dhabi",
       "start_date": "2026-09-05T23:16:56.978405Z",
-      "last_updated": "2026-12-11T21:59:37.353692Z",
+      "last_updated": "2026-12-11T22:05:09.852668Z",
       "status": "active",
       "plates": [
         {
@@ -23273,7 +23273,7 @@
           "plate_code": "10",
           "price": 850000,
           "bid_count": 197,
-          "status": "active"
+          "status": "completed"
         },
         {
           "id": "27913",
@@ -26212,6 +26212,14 @@
           "status": "completed"
         },
         {
+          "id": "28330",
+          "plate_number": "20300",
+          "plate_code": "2",
+          "price": 31000,
+          "bid_count": 15,
+          "status": "active"
+        },
+        {
           "id": "28245",
           "plate_number": "3121",
           "plate_code": "21",
@@ -26604,7 +26612,7 @@
           "status": "completed"
         }
       ],
-      "count": 430
+      "count": 431
     },
     "ajman": {
       "auction_id": "ajman_2026-10",
@@ -553328,7 +553336,7 @@
     "buynow_available": 274,
     "buynow_sold": 2292,
     "buynow_total": 2566,
-    "auctions_total": 430,
+    "auctions_total": 431,
     "archives_count": 44,
     "archived_buynow_count": 52,
     "archived_tracking_count": 55,
