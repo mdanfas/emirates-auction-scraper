@@ -3,7 +3,7 @@
   "emirate": "sharjah",
   "display_name": "Sharjah",
   "start_date": "2026-09-25T23:14:50.212604Z",
-  "last_updated": "2026-12-18T19:03:41.516349Z",
+  "last_updated": "2026-12-18T19:09:20.719244Z",
   "status": "active",
   "plates": {
     "2285": {
@@ -66,10 +66,10 @@
     "2286": {
       "plate_number": "54",
       "plate_code": "3",
-      "current_price": 1260000,
-      "bid_count": 121,
+      "current_price": 1262000,
+      "bid_count": 122,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -189,16 +189,20 @@
         {
           "price": 1260000,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 1262000,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
     "2287": {
       "plate_number": "90",
       "plate_code": "4",
-      "current_price": 1430000,
-      "bid_count": 57,
+      "current_price": 1440000,
+      "bid_count": 59,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -286,6 +290,10 @@
         {
           "price": 1430000,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 1440000,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
@@ -1347,7 +1355,7 @@
       "current_price": 55000,
       "bid_count": 63,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -1869,9 +1877,9 @@
       "bid_count": 49,
       "first_seen": "2026-12-12T07:26:06.058209Z",
       "last_seen": "2026-12-18T19:03:41.516233Z",
-      "status": "active",
-      "final_price": null,
-      "completed_at": null,
+      "status": "completed",
+      "final_price": 73500,
+      "completed_at": "2026-12-18T19:09:20.719143Z",
       "price_history": [
         {
           "price": 3000,
@@ -3042,10 +3050,10 @@
     "2318": {
       "plate_number": "10011",
       "plate_code": "4",
-      "current_price": 76500,
-      "bid_count": 116,
+      "current_price": 78500,
+      "bid_count": 120,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3189,6 +3197,10 @@
         {
           "price": 76500,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 78500,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
@@ -3514,10 +3526,10 @@
     "2322": {
       "plate_number": "14114",
       "plate_code": "4",
-      "current_price": 46000,
-      "bid_count": 51,
+      "current_price": 47000,
+      "bid_count": 53,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3581,16 +3593,20 @@
         {
           "price": 46000,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 47000,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
     "2323": {
       "plate_number": "25000",
       "plate_code": "4",
-      "current_price": 102000,
-      "bid_count": 60,
+      "current_price": 105000,
+      "bid_count": 66,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3690,6 +3706,10 @@
         {
           "price": 102000,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 105000,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
@@ -3773,10 +3793,10 @@
     "2325": {
       "plate_number": "40004",
       "plate_code": "4",
-      "current_price": 177500,
-      "bid_count": 107,
+      "current_price": 178500,
+      "bid_count": 109,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3920,16 +3940,20 @@
         {
           "price": 177500,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 178500,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
     "2326": {
       "plate_number": "44441",
       "plate_code": "4",
-      "current_price": 100500,
-      "bid_count": 87,
+      "current_price": 101000,
+      "bid_count": 88,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -4033,6 +4057,10 @@
         {
           "price": 100500,
           "timestamp": "2026-12-18T19:03:41.516233Z"
+        },
+        {
+          "price": 101000,
+          "timestamp": "2026-12-18T19:09:20.719143Z"
         }
       ]
     },
@@ -4043,9 +4071,9 @@
       "bid_count": 46,
       "first_seen": "2026-12-12T07:26:06.058209Z",
       "last_seen": "2026-12-18T19:03:41.516233Z",
-      "status": "active",
-      "final_price": null,
-      "completed_at": null,
+      "status": "completed",
+      "final_price": 90000,
+      "completed_at": "2026-12-18T19:09:20.719143Z",
       "price_history": [
         {
           "price": 5000,
@@ -5389,7 +5417,7 @@
       "current_price": 60500,
       "bid_count": 74,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T19:03:41.516233Z",
+      "last_seen": "2026-12-18T19:09:20.719143Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -5621,7 +5649,7 @@
   },
   "stats": {
     "total_plates_seen": 60,
-    "completed_plates": 49,
-    "active_plates": 11
+    "completed_plates": 51,
+    "active_plates": 9
   }
 }
