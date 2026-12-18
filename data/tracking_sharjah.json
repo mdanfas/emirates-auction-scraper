@@ -3,7 +3,7 @@
   "emirate": "sharjah",
   "display_name": "Sharjah",
   "start_date": "2026-09-25T23:14:50.212604Z",
-  "last_updated": "2026-12-18T21:03:42.277346Z",
+  "last_updated": "2026-12-18T21:09:42.195816Z",
   "status": "active",
   "plates": {
     "2285": {
@@ -66,10 +66,10 @@
     "2286": {
       "plate_number": "54",
       "plate_code": "3",
-      "current_price": 1490000,
-      "bid_count": 161,
+      "current_price": 1504000,
+      "bid_count": 164,
       "first_seen": "2026-12-12T07:26:06.058209Z",
-      "last_seen": "2026-12-18T21:03:42.277270Z",
+      "last_seen": "2026-12-18T21:09:42.195732Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -233,6 +233,10 @@
         {
           "price": 1490000,
           "timestamp": "2026-12-18T21:03:42.277270Z"
+        },
+        {
+          "price": 1504000,
+          "timestamp": "2026-12-18T21:09:42.195732Z"
         }
       ]
     },
