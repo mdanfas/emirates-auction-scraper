@@ -3,7 +3,7 @@
   "emirate": "fujairah",
   "display_name": "Fujairah",
   "start_date": "2026-11-06T21:43:06.550946Z",
-  "last_updated": "2026-12-25T20:45:35.994619Z",
+  "last_updated": "2026-12-25T20:51:18.854998Z",
   "status": "active",
   "plates": {
     "3492": {
@@ -3452,10 +3452,10 @@
     "3567": {
       "plate_number": "10",
       "plate_code": "B",
-      "current_price": 121500,
-      "bid_count": 98,
+      "current_price": 122000,
+      "bid_count": 99,
       "first_seen": "2026-12-18T20:57:55.783067Z",
-      "last_seen": "2026-12-25T20:45:35.994524Z",
+      "last_seen": "2026-12-25T20:51:18.854905Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3535,6 +3535,10 @@
         {
           "price": 121500,
           "timestamp": "2026-12-25T20:45:35.994524Z"
+        },
+        {
+          "price": 122000,
+          "timestamp": "2026-12-25T20:51:18.854905Z"
         }
       ]
     },
