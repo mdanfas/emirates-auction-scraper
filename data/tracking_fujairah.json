@@ -3,7 +3,7 @@
   "emirate": "fujairah",
   "display_name": "Fujairah",
   "start_date": "2026-11-06T21:43:06.550946Z",
-  "last_updated": "2026-12-25T20:28:43.098163Z",
+  "last_updated": "2026-12-25T20:34:17.158313Z",
   "status": "active",
   "plates": {
     "3492": {
@@ -2249,10 +2249,10 @@
     "3540": {
       "plate_number": "12221",
       "plate_code": "K",
-      "current_price": 34600,
-      "bid_count": 96,
+      "current_price": 35000,
+      "bid_count": 98,
       "first_seen": "2026-12-18T20:57:55.783067Z",
-      "last_seen": "2026-12-25T20:28:43.098061Z",
+      "last_seen": "2026-12-25T20:34:17.158222Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -2328,6 +2328,10 @@
         {
           "price": 34600,
           "timestamp": "2026-12-25T20:28:43.098061Z"
+        },
+        {
+          "price": 35000,
+          "timestamp": "2026-12-25T20:34:17.158222Z"
         }
       ]
     },
@@ -3448,10 +3452,10 @@
     "3567": {
       "plate_number": "10",
       "plate_code": "B",
-      "current_price": 120000,
-      "bid_count": 95,
+      "current_price": 120500,
+      "bid_count": 96,
       "first_seen": "2026-12-18T20:57:55.783067Z",
-      "last_seen": "2026-12-25T20:28:43.098061Z",
+      "last_seen": "2026-12-25T20:34:17.158222Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3519,6 +3523,10 @@
         {
           "price": 120000,
           "timestamp": "2026-12-25T20:28:43.098061Z"
+        },
+        {
+          "price": 120500,
+          "timestamp": "2026-12-25T20:34:17.158222Z"
         }
       ]
     },
