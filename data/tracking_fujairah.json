@@ -3,7 +3,7 @@
   "emirate": "fujairah",
   "display_name": "Fujairah",
   "start_date": "2026-11-06T21:43:06.550946Z",
-  "last_updated": "2026-12-25T20:22:51.642872Z",
+  "last_updated": "2026-12-25T20:28:43.098163Z",
   "status": "active",
   "plates": {
     "3492": {
@@ -1925,9 +1925,9 @@
       "bid_count": 43,
       "first_seen": "2026-12-18T20:57:55.783067Z",
       "last_seen": "2026-12-25T20:22:51.642769Z",
-      "status": "active",
-      "final_price": null,
-      "completed_at": null,
+      "status": "completed",
+      "final_price": 28000,
+      "completed_at": "2026-12-25T20:28:43.098061Z",
       "price_history": [
         {
           "price": 18200,
@@ -2249,10 +2249,10 @@
     "3540": {
       "plate_number": "12221",
       "plate_code": "K",
-      "current_price": 34200,
-      "bid_count": 94,
+      "current_price": 34600,
+      "bid_count": 96,
       "first_seen": "2026-12-18T20:57:55.783067Z",
-      "last_seen": "2026-12-25T20:22:51.642769Z",
+      "last_seen": "2026-12-25T20:28:43.098061Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -2324,6 +2324,10 @@
         {
           "price": 34200,
           "timestamp": "2026-12-25T20:22:51.642769Z"
+        },
+        {
+          "price": 34600,
+          "timestamp": "2026-12-25T20:28:43.098061Z"
         }
       ]
     },
@@ -3444,10 +3448,10 @@
     "3567": {
       "plate_number": "10",
       "plate_code": "B",
-      "current_price": 115500,
-      "bid_count": 93,
+      "current_price": 120000,
+      "bid_count": 95,
       "first_seen": "2026-12-18T20:57:55.783067Z",
-      "last_seen": "2026-12-25T20:22:51.642769Z",
+      "last_seen": "2026-12-25T20:28:43.098061Z",
       "status": "active",
       "final_price": null,
       "completed_at": null,
@@ -3511,6 +3515,10 @@
         {
           "price": 115500,
           "timestamp": "2026-12-25T20:22:51.642769Z"
+        },
+        {
+          "price": 120000,
+          "timestamp": "2026-12-25T20:28:43.098061Z"
         }
       ]
     },
@@ -4501,7 +4509,7 @@
   },
   "stats": {
     "total_plates_seen": 100,
-    "completed_plates": 97,
-    "active_plates": 3
+    "completed_plates": 98,
+    "active_plates": 2
   }
 }
